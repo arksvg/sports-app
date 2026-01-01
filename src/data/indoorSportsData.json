@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "title": "Table Tennis",
+    "image": "https://images.unsplash.com/photo-1534158914592-062992fbe900?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/2_XzXg6J3sM",
+    "description": "Table Tennis is a fast-paced indoor sport played on a table using paddles and a lightweight ball. It demands quick reflexes, sharp concentration, and precise control. The game improves hand-eye coordination and reaction speed. Players must anticipate shots and respond instantly. It is suitable for all age groups and skill levels.",
+    "rules": [
+      "Games are played up to 11 points.",
+      "The ball must bounce once on each side of the table.",
+      "Service alternates every two points.",
+      "A let is called if the serve touches the net and lands correctly.",
+      "The player who wins the majority of games wins the match."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Badminton",
+    "image": "https://images.unsplash.com/photo-1708312604109-16c0be9326cd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8YmFkbWludG9ufGVufDB8fDB8fHww",
+    "videoUrl": "https://www.youtube.com/embed/1UIj8iV-E5U",
+    "description": "Badminton is an indoor racket sport played with a shuttlecock across a net. It requires speed, agility, and strong footwork. Players rely on quick reflexes and accurate shot placement. The game improves cardiovascular fitness and flexibility. Badminton is played both competitively and recreationally.",
+    "rules": [
+      "Matches are played in a best-of-three games format.",
+      "Each game is played up to 21 points.",
+      "Only one hit is allowed to return the shuttlecock.",
+      "The shuttlecock must pass over the net to score.",
+      "The rally point scoring system is followed."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Basketball",
+    "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/wYjp2zoqQrs",
+    "description": "Basketball is an indoor team sport played on a court with two hoops. It requires agility, speed, and teamwork. Players must make quick decisions while attacking or defending. The game improves coordination and physical endurance. Basketball is popular in schools, colleges, and professional arenas.",
+    "rules": [
+      "Each team has 5 players on the court.",
+      "Points are scored by shooting the ball into the basket.",
+      "Players must dribble while moving with the ball.",
+      "Personal fouls result in free throws.",
+      "The team with the highest score wins the game."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Volleyball",
+    "image": "https://images.unsplash.com/photo-1592656094267-764a45160876?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/GnIyL9Q6rGM",
+    "description": "Volleyball is an indoor team sport played across a high net. It emphasizes coordination, timing, and teamwork. Players perform skills such as serving, setting, spiking, and blocking. The game improves jumping ability and reflexes. Volleyball builds strong communication and team spirit.",
+    "rules": [
+      "Each team has 6 players on the court.",
+      "The ball must be hit and not held.",
+      "Each team is allowed a maximum of 3 touches.",
+      "Players rotate positions after winning a serve.",
+      "A point is scored on every rally."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Chess",
+    "image": "https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/OCSbzArwB10",
+    "description": "Chess is a strategic indoor board game played between two players. It focuses on logical thinking, planning, and problem-solving skills. Players must anticipate opponents’ moves several steps ahead. The game improves concentration and mental discipline. Chess is recognized as a mind sport worldwide.",
+    "rules": [
+      "The game is played on an 8x8 board.",
+      "Each player controls 16 pieces.",
+      "The objective is to checkmate the opponent’s king.",
+      "Each piece moves according to specific rules.",
+      "A match ends by checkmate, draw, or resignation."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Carrom",
+    "image": "https://images.unsplash.com/photo-1620741211956-32977c8973be?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "videoUrl": "https://www.youtube.com/embed/JrJY3H5aKPY",
+    "description": "Carrom is a popular indoor board game played on a smooth wooden board. It requires precision, aim, and tactical thinking. Players use a striker to pocket coins. The game enhances focus and hand control. Carrom is widely played in homes and clubs.",
+    "rules": [
+      "The game is played by 2 or 4 players.",
+      "Players use a striker to pocket their coins.",
+      "The queen must be covered after pocketing.",
+      "Fouls result in penalties.",
+      "The player who pockets all their coins wins."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Snooker",
+    "image": "https://images.unsplash.com/photo-1534463868211-1203a5c900a9?q=80&w=1206&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "videoUrl": "https://www.youtube.com/embed/0zGxP0r4uWQ",
+    "description": "Snooker is an indoor cue sport played on a large table with balls and a cue stick. It requires precision, patience, and strategic planning. Players must calculate angles and control ball movement. The game improves focus and accuracy. Snooker is played professionally worldwide.",
+    "rules": [
+      "Played using a cue stick and balls.",
+      "Players score points by potting balls.",
+      "Balls must be hit in the correct sequence.",
+      "Fouls result in penalty points.",
+      "The player with the highest score wins."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Squash",
+    "image": "https://media.istockphoto.com/id/512686280/photo/below-view-of-young-man-and-woman-playing-squash.jpg?s=1024x1024&w=is&k=20&c=w5jYKTIv06dRiYEojc-lOAWe7PBKOstd3128BOisL90=",
+    "videoUrl": "https://www.youtube.com/embed/2YJgkzGQyEI",
+    "description": "Squash is an indoor racket sport played in an enclosed court. It requires speed, stamina, and quick decision-making. Players hit the ball against the front wall. The game improves agility and cardiovascular fitness. Squash is physically demanding and fast-paced.",
+    "rules": [
+      "Played by two players.",
+      "The ball must hit the front wall.",
+      "Only one bounce is allowed before return.",
+      "Points are scored on every rally.",
+      "The first player to reach the required points wins."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Gymnastics",
+    "image": "https://images.unsplash.com/photo-1607453998774-d533f65dac99?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/TpCkJ5X2n4A",
+    "description": "Gymnastics is an indoor sport that involves strength, flexibility, and balance. Athletes perform routines on various apparatus. The sport improves body control and coordination. It requires discipline and continuous practice. Gymnastics develops both physical and mental strength.",
+    "rules": [
+      "Athletes perform routines on specific apparatus.",
+      "Movements are judged based on difficulty and execution.",
+      "Time limits apply to routines.",
+      "Safety rules must be strictly followed.",
+      "Highest score determines the winner."
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Wrestling",
+    "image": "https://images.unsplash.com/photo-1599058917212-d750089bc07c?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/fz4PjMHTuU4",
+    "description": "Wrestling is an indoor contact sport that tests strength and technique. It requires balance, endurance, and tactical skill. Players aim to control and pin opponents. The sport builds physical toughness and discipline. Wrestling is practiced in competitive arenas worldwide.",
+    "rules": [
+      "Matches are played between two wrestlers.",
+      "Points are scored through takedowns and holds.",
+      "Illegal moves are penalized.",
+      "Matches are divided into timed rounds.",
+      "The wrestler with the most points wins."
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Boxing",
+    "image": "https://images.unsplash.com/photo-1599058917761-8c3aafc7ed5f?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/7k3ZPz1o9Vg",
+    "description": "Boxing is an indoor combat sport performed inside a ring. It requires strength, speed, and defensive skills. Boxers use punches while following strict safety rules. The sport improves stamina and coordination. Boxing also builds confidence and discipline.",
+    "rules": [
+      "Boxers compete in weight categories.",
+      "Punches are allowed only above the waist.",
+      "Matches are divided into rounds.",
+      "Knockouts or points decide the winner.",
+      "Protective gear is mandatory."
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Indoor Kabaddi",
+    "image": "https://images.unsplash.com/photo-1623747725381-91b2d97e2f41?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/8eIyls4c8nk",
+    "description": "Indoor Kabaddi is a traditional Indian team sport played on a mat or indoor court. It combines strength, agility, and strategy. Raiders must enter the opponent’s half and return safely. The game demands breath control and teamwork. Kabaddi builds physical endurance and mental toughness.",
+    "rules": [
+      "Each team has 7 players.",
+      "Raiders must chant \"Kabaddi\" continuously.",
+      "Points are earned by touching opponents.",
+      "Defenders score by stopping the raider.",
+      "The team with the highest points wins."
+    ]
+  }
+]

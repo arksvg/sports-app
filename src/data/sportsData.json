@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "title": "Cricket",
+    "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/AqtpNkMvj5Y",
+    "description": "Cricket is an outdoor bat-and-ball team sport played between two teams of eleven players. It requires coordination, strategic planning, and teamwork. The game improves focus and decision-making skills. Cricket is widely played in schools, colleges, and international arenas.",
+    "rules": [
+      "Each team has 11 players.",
+      "Matches are played in innings.",
+      "Runs are scored by hitting the ball and running between wickets.",
+      "Batters can be dismissed in several ways such as bowled or caught.",
+      "The team with the highest runs wins."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Football",
+    "image": "https://media.istockphoto.com/id/813818990/photo/soccer-football-on-the-green-grass-of-soccer-field.webp?a=1&s=612x612&w=0&k=20&c=IbmWuGmZYFEOnc8DOHkR1_lXiSnpQX3kXm6c99fFfu8=",
+    "videoUrl": "https://www.youtube.com/embed/bzSTpdcs-EI",
+    "description": "Football is a popular outdoor team sport played with a spherical ball. It builds stamina, speed, and teamwork. The game requires high physical fitness and coordination. Football promotes discipline and sportsmanship.",
+    "rules": [
+      "Each team has 11 players including a goalkeeper.",
+      "Match duration is 90 minutes.",
+      "Only the goalkeeper can use hands inside the penalty area.",
+      "A goal is scored when the ball crosses the goal line.",
+      "The team with more goals wins."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Hockey",
+    "image": "https://media.istockphoto.com/id/494130606/photo/hockey-player-in-a-field.jpg?s=1024x1024&w=is&k=20&c=6CVVVDyrZL6_ldZQdNLf6LjfEE6-6F9PFUZ9gbtse4E=",
+    "videoUrl": "https://www.youtube.com/embed/8H269FhO6W0",
+    "description": "Hockey is a fast-paced outdoor sport played using sticks and a ball. It demands agility, endurance, and teamwork. Players must control the ball while moving quickly. Hockey holds national importance in India.",
+    "rules": [
+      "Each team has 11 players.",
+      "The ball is hit using the flat side of the stick.",
+      "Goals are scored by hitting the ball into the net.",
+      "Dangerous play is penalized.",
+      "The team with the most goals wins."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Athletics",
+    "image": "https://media.istockphoto.com/id/184629980/photo/racers-at-the-start-line-on-a-track.jpg?s=1024x1024&w=is&k=20&c=bqi1d9O0uLBmjUFirSUBvdI7-VJ5i_c4HWP3DUMw_wQ=",
+    "videoUrl": "https://www.youtube.com/embed/3nbjhpcZ9_g",
+    "description": "Athletics includes outdoor track and field events such as running, jumping, and throwing. It builds strength, speed, and endurance. The sport develops discipline and physical fitness. Athletics forms the base of many sports.",
+    "rules": [
+      "Includes track and field events.",
+      "False starts may lead to disqualification.",
+      "Athletes must stay within lanes.",
+      "Distances and heights are measured accurately.",
+      "Rules vary by event."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Basketball",
+    "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/wYjp2zoqQrs",
+    "description": "Basketball is played outdoors on courts with two teams. It requires speed, agility, and teamwork. Players score points by shooting the ball into the hoop. The game improves coordination and stamina.",
+    "rules": [
+      "Each team has 5 players.",
+      "Players must dribble while moving.",
+      "Points are scored by baskets.",
+      "Fouls lead to free throws.",
+      "Team with highest score wins."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Volleyball",
+    "image": "https://images.unsplash.com/photo-1592656094267-764a45160876?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/GnIyL9Q6rGM",
+    "description": "Volleyball is an outdoor team sport played across a net. It focuses on coordination, communication, and timing. Players perform serves, spikes, and blocks. Volleyball builds team spirit and reflexes.",
+    "rules": [
+      "Each team has 6 players.",
+      "Maximum of 3 touches per team.",
+      "The ball must not be held.",
+      "Players rotate after winning serve.",
+      "Points are scored on every rally."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Tennis",
+    "image": "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/H7c75GqG0aA",
+    "description": "Tennis is an outdoor racket sport played individually or in doubles. It improves agility, reflexes, and focus. Players use strategic shot placement to win points. Tennis develops physical and mental strength.",
+    "rules": [
+      "Ball must cross the net into opponent’s court.",
+      "Matches are played in sets.",
+      "Points are scored when opponent fails to return.",
+      "Ball must land within boundaries.",
+      "Serve alternates after each game."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Badminton",
+    "image": "https://images.unsplash.com/photo-1708312604109-16c0be9326cd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8YmFkbWludG9ufGVufDB8fDB8fHww",
+    "videoUrl": "https://www.youtube.com/embed/1UIj8iV-E5U",
+    "description": "Badminton is played outdoors recreationally with rackets and a shuttlecock. It requires quick movement and sharp reflexes. The sport improves cardiovascular fitness and coordination. Badminton is popular among all age groups.",
+    "rules": [
+      "Best of three games format.",
+      "Each game is played to 21 points.",
+      "Only one hit allowed per side.",
+      "Shuttlecock must pass over the net.",
+      "Rally point scoring system is used."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Kabaddi",
+    "image": "https://images.unsplash.com/photo-1623747725381-91b2d97e2f41?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/8eIyls4c8nk",
+    "description": "Kabaddi is a traditional outdoor contact team sport from India. It combines strength, agility, and strategy. Players raid the opponent’s half to score points. Kabaddi builds endurance and mental toughness.",
+    "rules": [
+      "Each team has 7 players.",
+      "Raider must chant \"Kabaddi\" continuously.",
+      "Points are earned by tagging defenders.",
+      "Defenders score by tackling raider.",
+      "Team with most points wins."
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Kho-Kho",
+    "image": "https://images.unsplash.com/photo-1599058917564-1c5bb1824eeb?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/2tFq5KpG8Ck",
+    "description": "Kho-Kho is a traditional Indian outdoor sport emphasizing speed and agility. It involves chasing and dodging opponents. The game improves reflexes and teamwork. Kho-Kho is popular in schools and colleges.",
+    "rules": [
+      "Each team has 12 players.",
+      "Nine players take the field at a time.",
+      "Chasers must touch defenders to get them out.",
+      "Pole turning is allowed.",
+      "Team with more outs wins."
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Throwball",
+    "image": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/xm6kN4d5r90",
+    "description": "Throwball is an outdoor team sport mainly played by women. It involves throwing and catching the ball across a net. The game builds upper body strength and coordination. Throwball improves teamwork and communication.",
+    "rules": [
+      "Each team has 7 players.",
+      "Ball must be thrown, not hit.",
+      "Catching the ball is mandatory.",
+      "Three passes allowed before throw.",
+      "Points are scored when opponent misses."
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Handball",
+    "image": "https://images.unsplash.com/photo-1607346256330-dee7f7c6d1e9?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/9qz2zj7ZP5M",
+    "description": "Handball is an outdoor team sport played by passing and throwing a ball. It requires speed, coordination, and teamwork. Players aim to score goals by throwing the ball into the net. Handball builds stamina and agility.",
+    "rules": [
+      "Each team has 7 players.",
+      "Players may take three steps without dribbling.",
+      "Goals are scored by throwing into the net.",
+      "Physical fouls are penalized.",
+      "Team with highest goals wins."
+    ]
+  }
+]
